@@ -48,6 +48,14 @@ export const property = {
   petsAllowed: null as boolean | null,
   telephone: '+48722765101',
   priceRange: 'od 399 zł/noc',
+  // Profile obiektu w serwisach zewnętrznych — używane w sekcji opinii, stopce i w sameAs (schema.org).
+  // TODO: Gdy będzie dostępny bezpośredni link „Napisz opinię” z Profilu Firmy w Google
+  // (np. https://g.page/r/XXXX/review), wstaw go do googleReviewUrl.
+  googleMapsUrl:
+    'https://www.google.com/maps/search/?api=1&query=In%20The%20Woods%20Supra%C5%9Bl%20Konne%20109',
+  googleReviewUrl:
+    'https://www.google.com/maps/search/?api=1&query=In%20The%20Woods%20Supra%C5%9Bl%20Konne%20109',
+  bookingUrl: 'https://www.booking.com/hotel/pl/in-the-wood.pl.html',
   // TODO: Add only reviews and ratings that are published visibly on the website.
   reviews: [] as {
     author: string;

@@ -1,5 +1,6 @@
 import { useScrollReveal } from '@/hooks/useScrollAnimation';
-import { Star } from 'lucide-react';
+import { Star, ExternalLink } from 'lucide-react';
+import { property } from '@/data/property';
 
 type Source = 'google' | 'booking' | 'airbnb' | 'doginclusive';
 
@@ -196,6 +197,40 @@ const TestimonialsSection = () => {
               </div>
             );
           })}
+        </div>
+
+        <div className="mt-16 max-w-2xl mx-auto text-center space-y-5">
+          <h3 className="font-serif text-2xl text-foreground">
+            Byliście u&nbsp;nas? Podzielcie się opinią
+          </h3>
+          <p className="text-sm text-muted-foreground font-sans leading-relaxed">
+            Kilka zdań od Was to dla nas ogromna pomoc — dzięki nim kolejni goście łatwiej znajdą
+            drogę do&nbsp;In The Woods. Dziękujemy za każdą opinię!
+          </p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <a
+              href={property.googleReviewUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Wystaw opinię w Mapach Google (otworzy się w nowej karcie)"
+              className="inline-flex items-center justify-center gap-2 rounded-md border border-border bg-background px-5 py-3 text-sm font-medium text-foreground hover:bg-muted transition-colors"
+            >
+              <GoogleLogo className="h-4 w-4" />
+              Opinia w Mapach Google
+              <ExternalLink className="h-3.5 w-3.5 text-muted-foreground" aria-hidden="true" />
+            </a>
+            <a
+              href={property.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="In The Woods na Booking.com (otworzy się w nowej karcie)"
+              className="inline-flex items-center justify-center gap-2 rounded-md border border-border bg-background px-5 py-3 text-sm font-medium text-foreground hover:bg-muted transition-colors"
+            >
+              <BookingLogo className="h-4 w-4" />
+              Opinia na Booking.com
+              <ExternalLink className="h-3.5 w-3.5 text-muted-foreground" aria-hidden="true" />
+            </a>
+          </div>
         </div>
       </div>
     </section>

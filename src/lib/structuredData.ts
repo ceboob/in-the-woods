@@ -25,6 +25,7 @@ export function buildVacationRentalSchema(property: Property) {
       ...property.address,
     },
     telephone: property.telephone,
+    sameAs: [property.googleMapsUrl, property.bookingUrl],
     priceRange: property.priceRange,
     ...(property.checkinTime ? { checkinTime: property.checkinTime } : {}),
     ...(property.checkoutTime ? { checkoutTime: property.checkoutTime } : {}),

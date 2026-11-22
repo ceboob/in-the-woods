@@ -1,3 +1,4 @@
+import { property } from '@/data/property';
 import { Instagram, Facebook, Phone, Mail } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import GuideLinks from '@/components/GuideLinks';
@@ -90,7 +91,7 @@ const Footer = () => (
             />
           </a>
           <a
-            href="https://alohacamp.com/pl/property/dom-w-puszczy-z-ruska-bania-5875"
+            href={property.bookingUrl}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Booking.com (otworzy się w&nbsp;nowej karcie)"
@@ -124,10 +125,7 @@ const Footer = () => (
         </div>
 
         <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-white/70">
-          <Link
-            to="/"
-            className="text-white/90 transition-colors hover:text-primary"
-          >
+          <Link to="/" className="text-white/90 transition-colors hover:text-primary">
             Noclegi Supraśl
           </Link>
           <Link
