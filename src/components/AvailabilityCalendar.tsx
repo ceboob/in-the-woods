@@ -1,6 +1,16 @@
 import { useState, useMemo, useCallback, useEffect } from 'react';
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
-import { ChevronLeft, ChevronRight, Filter, Users, Calculator } from 'lucide-react';
+import {
+  ChevronLeft,
+  ChevronRight,
+  Filter,
+  Users,
+  Calculator,
+  Home,
+  CalendarDays,
+  Percent,
+  Bath,
+} from 'lucide-react';
 import {
   SEASONS,
   getPriceForDate,
@@ -432,15 +442,51 @@ const AvailabilityCalendar = () => {
         )}
 
         {/* Season info */}
-        <div className="mt-4 text-center space-y-1">
-          <p className="text-xs text-muted-foreground">
-            Ceny od <strong>{MIN_NIGHTLY_RATE} zł/noc</strong> za cały dom. Dopłata <strong>+{WEEKEND_SURCHARGE} zł</strong>{' '}
-            dotyczy nocy rozpoczynających się w piątek lub sobotę; niedziela korzysta ze stawki
-            Nd–Czw. Przy pobycie 7+ nocy rabat {LONG_STAY_DISCOUNT * 100}% obejmuje nocleg, nie opcjonalną
-            balię ({GARDEN_TUB_PRICE} zł za pobyt).
-          </p>
-          <p className="text-[11px] text-muted-foreground/60">
-            Ostatnia aktualizacja dostępności: {new Date(BLOCKED_DATES_LAST_UPDATED).toLocaleDateString('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' })}
+        <div className="mt-6 space-y-4">
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {[
+              {
+                icon: Home,
+                title: `od ${MIN_NIGHTLY_RATE} zł / noc`,
+                desc: 'Cena za cały dom, niezależnie od liczby gości.',
+              },
+              {
+                icon: CalendarDays,
+                title: `+${WEEKEND_SURCHARGE} zł w weekend`,
+                desc: 'Za noce z piątku i soboty. Niedziela w stawce Nd–Czw.',
+              },
+              {
+                icon: Percent,
+                title: `−${LONG_STAY_DISCOUNT * 100}% od 7 nocy`,
+                desc: 'Rabat obejmuje cenę noclegu.',
+              },
+              {
+                icon: Bath,
+                title: `Balia ${GARDEN_TUB_PRICE} zł / pobyt`,
+                desc: 'Opcjonalnie, nie podlega rabatowi.',
+              },
+            ].map(({ icon: Icon, title, desc }) => (
+              <li
+                key={title}
+                className="flex items-start gap-3 rounded-xl border border-border bg-background/70 p-4 text-left"
+              >
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                  <Icon className="h-4 w-4" aria-hidden="true" />
+                </span>
+                <span className="space-y-0.5">
+                  <span className="block text-sm font-semibold text-foreground">{title}</span>
+                  <span className="block text-xs leading-relaxed text-muted-foreground">{desc}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p className="text-center text-[11px] text-muted-foreground/70">
+            Ostatnia aktualizacja dostępności:{' '}
+            {new Date(BLOCKED_DATES_LAST_UPDATED).toLocaleDateString('pl-PL', {
+              day: 'numeric',
+              month: 'long',
+              year: 'numeric',
+            })}
           </p>
         </div>
       </div>
