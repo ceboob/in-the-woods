@@ -3,6 +3,7 @@ import { getRouteManifest } from './lib/route-manifest.mjs';
 
 const SITEMAP_FILE = 'public/sitemap.xml';
 const BASE_URL = 'https://www.suprasl.online';
+const LAZYWEB_GUIDE_ROUTE = '/agents/agent-access';
 
 function defaultMetaForRoute(route) {
   if (route === '/') {
@@ -25,6 +26,7 @@ function defaultMetaForRoute(route) {
 }
 
 const { indexableRoutes: routes } = getRouteManifest();
+const sitemapRoutes = [...routes, LAZYWEB_GUIDE_ROUTE];
 
 const oldSitemap = fs.readFileSync(SITEMAP_FILE, 'utf8');
 
@@ -40,7 +42,7 @@ for (const block of oldSitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
   oldMeta.set(route, { changefreq, priority });
 }
 
-const xmlEntries = routes
+const xmlEntries = sitemapRoutes
   .map((route) => {
     const loc = route === '/' ? `${BASE_URL}/` : `${BASE_URL}${route}`;
     const meta = oldMeta.get(route) ?? defaultMetaForRoute(route);
@@ -59,4 +61,4 @@ ${xmlEntries}
 `;
 
 fs.writeFileSync(SITEMAP_FILE, xml);
-console.log(`Generated sitemap for ${routes.length} routes.`);
+console.log(`Generated sitemap for ${sitemapRoutes.length} routes.`);

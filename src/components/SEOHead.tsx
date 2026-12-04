@@ -57,6 +57,28 @@ const SEOHead = ({
 
       {!noindex ? <link rel="alternate" hrefLang="pl" href={canonical} /> : null}
       {!noindex ? <link rel="alternate" hrefLang="x-default" href={canonical} /> : null}
+      {!noindex ? (
+        <link
+          rel="describedby"
+          type="text/html"
+          href="https://www.suprasl.online/agents/agent-access"
+        />
+      ) : null}
+      {!noindex ? <link rel="mcp" href="https://www.suprasl.online/agents/mcp/public" /> : null}
+      {!noindex ? (
+        <link
+          rel="alternate"
+          type="text/markdown"
+          href={`https://www.suprasl.online/agents/page.md?url=${encodeURIComponent(canonical)}`}
+        />
+      ) : null}
+      {!noindex ? (
+        <script
+          defer
+          src="https://app.thelazyweb.com/assets/lazyweb.js"
+          data-lazyweb-site="abad26b0-19b6-4fac-aefa-75868b49e643"
+        />
+      ) : null}
 
       {/* Open Graph */}
       <meta property="og:title" content={title} />

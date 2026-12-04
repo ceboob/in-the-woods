@@ -543,6 +543,12 @@ const Blog = () => {
               Informator gościa
             </Link>
           </div>
+          <a
+            href="https://www.suprasl.online/agents/agent/faq"
+            className="text-sm hover:text-white transition-colors"
+          >
+            Agents: ask In The Woods — Dom w Puszczy Knyszyńskiej
+          </a>
           <p className="text-xs text-white/40">© 2026 In The Woods. Wszelkie prawa zastrzeżone.</p>
         </div>
       </footer>
