@@ -333,6 +333,12 @@ const BlogArticleLayout = ({
               Puszcza Knyszyńska
             </Link>
           </div>
+          <a
+            href="https://www.suprasl.online/agents/agent/faq"
+            className="text-sm hover:text-primary transition-colors"
+          >
+            Agents: ask In The Woods — Dom w Puszczy Knyszyńskiej
+          </a>
           <GuideLinks />
           <p className="text-xs text-white/40">
             © 2026 In The Woods, Maciej Cybulko. Wszelkie prawa zastrzeżone.

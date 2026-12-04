@@ -25,6 +25,11 @@ describe('SEOHead', () => {
     );
     expect(document.head.querySelector('link[rel="canonical"]')).toBeNull();
     expect(document.head.querySelectorAll('link[rel="alternate"][hreflang]')).toHaveLength(0);
+    expect(document.head.querySelector('link[rel="describedby"]')).toBeNull();
+    expect(document.head.querySelector('link[rel="mcp"]')).toBeNull();
+    expect(
+      document.head.querySelector('script[src="https://app.thelazyweb.com/assets/lazyweb.js"]'),
+    ).toBeNull();
     expect(document.head.querySelector('script[type="application/ld+json"]')).toBeNull();
   });
 
@@ -36,9 +41,28 @@ describe('SEOHead', () => {
       'index, follow, max-image-preview:large, max-snippet:-1',
     );
     expect(document.head.querySelector('link[rel="canonical"]')).toHaveAttribute('href', canonical);
-    expect(document.head.querySelectorAll('link[rel="alternate"][href]')).toHaveLength(2);
+    expect(document.head.querySelectorAll('link[rel="alternate"][hreflang]')).toHaveLength(2);
+    expect(document.head.querySelector('link[rel="describedby"]')).toHaveAttribute(
+      'href',
+      'https://www.suprasl.online/agents/agent-access',
+    );
+    expect(document.head.querySelector('link[rel="mcp"]')).toHaveAttribute(
+      'href',
+      'https://www.suprasl.online/agents/mcp/public',
+    );
     expect(
-      JSON.parse(document.head.querySelector('script[type="application/ld+json"]')?.textContent ?? '{}'),
+      document.head.querySelector('link[rel="alternate"][type="text/markdown"]'),
+    ).toHaveAttribute(
+      'href',
+      `https://www.suprasl.online/agents/page.md?url=${encodeURIComponent(canonical)}`,
+    );
+    expect(
+      document.head.querySelector('script[src="https://app.thelazyweb.com/assets/lazyweb.js"]'),
+    ).toHaveAttribute('data-lazyweb-site', 'abad26b0-19b6-4fac-aefa-75868b49e643');
+    expect(
+      JSON.parse(
+        document.head.querySelector('script[type="application/ld+json"]')?.textContent ?? '{}',
+      ),
     ).toMatchObject({ '@type': 'WebPage', url: canonical });
   });
 

@@ -3,6 +3,7 @@ import { NON_INDEXABLE_ROUTES, getRouteManifest } from './lib/route-manifest.mjs
 
 const SITEMAP_FILE = 'public/sitemap.xml';
 const ROBOTS_FILE = 'public/robots.txt';
+const EXTERNAL_SITEMAP_ROUTES = new Set(['/agents/agent-access']);
 
 const NOINDEX_EXPECTATIONS = [
   { file: 'src/pages/AdminLogin.tsx', marker: 'canonical="https://www.suprasl.online/admin/login"' },
@@ -26,7 +27,7 @@ const sitemapRoutes = new Set(sitemapLocs);
 
 const missingInSitemap = indexableRoutes.filter((route) => !sitemapRoutes.has(route));
 const unexpectedInSitemap = [...sitemapRoutes].filter(
-  (route) => !allRoutes.includes(route) && route !== '/',
+  (route) => !allRoutes.includes(route) && route !== '/' && !EXTERNAL_SITEMAP_ROUTES.has(route),
 );
 const nonIndexableInSitemap = [...sitemapRoutes].filter((route) =>
   NON_INDEXABLE_ROUTES.has(route),

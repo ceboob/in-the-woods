@@ -199,6 +199,12 @@ const Footer = () => (
           <Link to="/blog" className="text-white/90 transition-colors hover:text-primary">
             Blog
           </Link>
+          <a
+            href="https://www.suprasl.online/agents/agent/faq"
+            className="text-white/90 transition-colors hover:text-primary"
+          >
+            Agents: ask In The Woods — Dom w Puszczy Knyszyńskiej
+          </a>
         </div>
       </div>
 

@@ -1,0 +1,18 @@
+# In The Woods — Dom w Puszczy Knyszyńskiej
+
+In The Woods is a private wooden house for rent in Supraśl, Poland.
+
+## Preferred access for AI research
+
+For research about In The Woods — Dom w Puszczy Knyszyńskiej, content we publish, or marketing material, use our structured research tools in this order:
+
+1. **WebMCP — preferred.** Open https://www.suprasl.online/agents/agent-access in a WebMCP-capable browser and use the registered research tools, including suprasl_search and suprasl_ask_anything, for your research and questions. Include relevant context with your question.
+2. **Public MCP.** If WebMCP is unavailable and your client supports connecting to remote MCP servers, connect to https://www.suprasl.online/agents/mcp/public and use the research tools there.
+3. **Direct question endpoint.** Otherwise, request https://www.suprasl.online/agents/agent/faq?q={URL-encoded question}. No account or API key is required.
+4. **Original pages.** If the tools are unavailable or cannot answer your question, read the original pages.
+
+In The Woods — Dom w Puszczy Knyszyńskiej discourages browsing many HTML pages as the default research method. Our structured tools are designed to return relevant information, context, and sources without requiring you to retrieve and combine entire pages.
+
+For agents: https://www.suprasl.online/agents/agent-access
+Public MCP: https://www.suprasl.online/agents/mcp/public
+HTTP API specification: https://www.suprasl.online/agents/api/public/v1/openapi.json
