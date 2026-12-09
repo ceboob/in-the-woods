@@ -16,6 +16,16 @@
       "permanent": true
     },
     {
+      "source": "/blog/atrakcje-suprasl",
+      "destination": "/atrakcje-suprasl",
+      "permanent": true
+    },
+    {
+      "source": "/blog/noclegi-suprasl",
+      "destination": "/noclegi-suprasl",
+      "permanent": true
+    },
+    {
       "source": "/blog/suprasl-atrakcje-national-geographic",
       "destination": "/atrakcje-suprasl",
       "permanent": true
