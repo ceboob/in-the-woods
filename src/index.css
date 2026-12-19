@@ -3,6 +3,115 @@
 @tailwind components;
 @tailwind utilities;
 
+.brand-logo--surface {
+  filter: brightness(0);
+}
+
+[data-theme="dark"] .brand-logo--surface {
+  filter: none;
+}
+
+.bg-transparent .brand-logo {
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85));
+}
+
+.home-loading {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: #22170e;
+  color: #fff;
+}
+
+.home-loading__logo {
+  width: min(100%, 22rem);
+}
+
+.home-loading__track {
+  width: min(100%, 15rem);
+  height: 3px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.home-loading__bar {
+  width: 40%;
+  height: 100%;
+  background: #e6ca6b;
+  animation: home-loading-progress 1.2s ease-in-out infinite alternate;
+}
+
+.home-loading__label {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+}
+
+@keyframes home-loading-progress {
+  from { transform: translateX(0); }
+  to { transform: translateX(150%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-loading__bar {
+    animation: none;
+    width: 100%;
+  }
+}
+
+.forest-section {
+  --foreground: 45 30% 96%;
+  --muted-foreground: 140 18% 86%;
+  --text-body: 140 18% 90%;
+  --text-heading: 45 30% 96%;
+  --teal: 140 32% 78%;
+  --border: 145 18% 45%;
+  background-color: #16392d;
+  color: hsl(var(--text-body));
+}
+
+.forest-section :is(.bg-card, .bg-background, .card-premium) {
+  --foreground: 0 0% 26.7%;
+  --muted-foreground: 0 0% 33.3%;
+  --text-body: 0 0% 33.3%;
+  --text-heading: 0 0% 20%;
+  --teal: 186 54% 27%;
+  --border: 0 0% 88%;
+  color: hsl(var(--text-body));
+}
+
+[data-theme="dark"] .forest-section :is(.bg-card, .bg-background, .card-premium) {
+  --foreground: 0 0% 90%;
+  --muted-foreground: 0 0% 70%;
+  --text-body: 0 0% 78%;
+  --text-heading: 0 0% 94%;
+  --teal: 186 45% 62%;
+  --border: 180 6% 22%;
+}
+
+.forest-section :is(.bg-card, .bg-background, .card-premium) .text-primary {
+  color: #765a0a;
+}
+
+[data-theme="dark"] .forest-section :is(.bg-card, .bg-background, .card-premium) .text-primary {
+  color: hsl(var(--primary));
+}
+
+.forest-section .btn-outline:hover {
+  color: #16392d;
+}
+
+.forest-section .prose {
+  --tw-prose-body: hsl(var(--text-body));
+  --tw-prose-headings: hsl(var(--text-heading));
+  --tw-prose-bold: hsl(var(--text-heading));
+  --tw-prose-links: hsl(var(--primary));
+}
+
 @layer base {
   :root {
     --background: 0 0% 97.6%;

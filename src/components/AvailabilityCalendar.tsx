@@ -222,7 +222,7 @@ const AvailabilityCalendar = () => {
   };
 
   return (
-    <section className="section-padding bg-secondary">
+    <section className="section-padding forest-section">
       <div
         ref={ref}
         className={`max-w-xl mx-auto transition-all duration-1000 delay-200 ease-out ${isVisible ? 'opacity-100 translate-y-0 scale-100' : 'opacity-0 translate-y-12 scale-[0.97]'}`}
@@ -303,7 +303,7 @@ const AvailabilityCalendar = () => {
 
               if (!show && !past) {
                 return (
-                  <div key={formatDateKey(date)} className="text-center py-2.5 text-sm opacity-20">
+                  <div key={formatDateKey(date)} className="text-center py-2.5 text-sm">
                     <span className="text-muted-foreground">{date.getDate()}</span>
                   </div>
                 );
@@ -321,7 +321,7 @@ const AvailabilityCalendar = () => {
                   onMouseLeave={() => setHoverDate(null)}
                   className={`relative text-center py-1.5 text-sm transition-colors cursor-pointer disabled:cursor-default ${
                     past
-                      ? 'text-muted-foreground/40'
+                      ? 'text-muted-foreground line-through'
                       : blocked
                         ? 'bg-destructive/10 text-destructive line-through'
                         : rangeStart || rangeEnd
@@ -468,7 +468,7 @@ const AvailabilityCalendar = () => {
             ].map(({ icon: Icon, title, desc }) => (
               <li
                 key={title}
-                className="flex items-start gap-3 rounded-xl border border-border bg-background/70 p-4 text-left"
+                className="flex items-start gap-3 rounded-xl border border-border bg-background p-4 text-left"
               >
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
                   <Icon className="h-4 w-4" aria-hidden="true" />
@@ -480,7 +480,7 @@ const AvailabilityCalendar = () => {
               </li>
             ))}
           </ul>
-          <p className="text-center text-[11px] text-muted-foreground/70">
+          <p className="text-center text-[11px] text-muted-foreground">
             Ostatnia aktualizacja dostępności:{' '}
             {new Date(BLOCKED_DATES_LAST_UPDATED).toLocaleDateString('pl-PL', {
               day: 'numeric',

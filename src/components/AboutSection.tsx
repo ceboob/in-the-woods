@@ -6,7 +6,7 @@ const AboutSection = () => {
   const { ref, isVisible } = useScrollReveal();
 
   return (
-    <section id="o-miejscu" className="section-padding bg-warm-white">
+    <section id="o-miejscu" className="section-padding forest-section">
       <div
         ref={ref}
         className={`max-w-7xl mx-auto grid md:grid-cols-2 gap-12 lg:gap-20 items-center reveal-section ${isVisible ? 'is-revealed' : ''}`}

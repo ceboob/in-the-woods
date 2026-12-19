@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import ThemeToggle from '@/components/ThemeToggle';
+import BrandLogo from '@/components/BrandLogo';
 
 interface DropdownItem {
   label: string;
@@ -103,13 +104,13 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-16 md:h-20">
         <button
           onClick={() => handleClick('#hero')}
-          className={`font-display text-2xl md:text-3xl transition-colors duration-500 logo-glow ${scrolled ? 'text-foreground' : 'text-white'}`}
+          aria-label="In The Woods — wróć na początek strony"
         >
-          In The Woods
+          <BrandLogo onSurface={scrolled} className="w-40 lg:w-44" />
         </button>
 
         {/* Desktop nav */}
-        <div className="hidden md:flex items-center gap-3 lg:gap-6">
+        <div className="hidden xl:flex items-center gap-3 lg:gap-6">
           {navItems.map((item) =>
             item.dropdown ? (
               <div
@@ -174,10 +175,10 @@ const Navbar = () => {
 
         {/* Mobile hamburger */}
         <ThemeToggle
-          className={`md:hidden inline-flex h-9 w-9 items-center justify-center rounded-full border border-current transition-colors ${scrolled ? 'text-foreground' : 'text-white'}`}
+          className={`xl:hidden inline-flex h-9 w-9 items-center justify-center rounded-full border border-current transition-colors ${scrolled ? 'text-foreground' : 'text-white'}`}
         />
         <button
-          className={`md:hidden transition-colors duration-500 ${scrolled ? 'text-foreground' : 'text-white'}`}
+          className={`xl:hidden transition-colors duration-500 ${scrolled ? 'text-foreground' : 'text-white'}`}
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label={menuOpen ? 'Zamknij menu' : 'Otwórz menu'}
           aria-expanded={menuOpen}
@@ -188,7 +189,7 @@ const Navbar = () => {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="md:hidden bg-background border-t border-border px-6 py-6 space-y-1 max-h-[80vh] overflow-y-auto">
+        <div className="xl:hidden bg-background border-t border-border px-6 py-6 space-y-1 max-h-[80vh] overflow-y-auto">
           {navItems.map((item) =>
             item.dropdown ? (
               <div key={item.label}>

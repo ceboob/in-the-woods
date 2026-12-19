@@ -82,7 +82,7 @@ const PricingSection = () => {
   };
 
   return (
-    <section id="cennik" className="section-padding bg-secondary">
+    <section id="cennik" className="section-padding forest-section">
       <div
         ref={ref}
         className={`max-w-5xl mx-auto reveal-section ${isVisible ? 'is-revealed' : ''}`}
@@ -168,7 +168,7 @@ const PricingSection = () => {
               <e.icon className="w-6 h-6 text-primary mx-auto" strokeWidth={1.5} />
               <p className="font-heading text-sm font-semibold text-foreground">{e.title}</p>
               <p className="text-sm text-muted-foreground">{e.desc}</p>
-              <p className="text-[11px] text-muted-foreground/70">{e.note}</p>
+              <p className="text-[11px] text-muted-foreground">{e.note}</p>
             </div>
           ))}
         </div>
@@ -204,7 +204,7 @@ const PricingSection = () => {
         <div className="text-center space-y-3">
           <div className="flex items-center justify-center gap-3 pb-1">
             <StripeSecurityTooltip>
-              <div className="flex items-center gap-2.5 text-xs text-muted-foreground bg-background/80 border border-border rounded-full px-5 py-2.5 cursor-help">
+              <div className="flex items-center gap-2.5 text-xs text-muted-foreground bg-background border border-border rounded-full px-5 py-2.5 cursor-help">
                 <svg
                   viewBox="0 0 60 25"
                   className="w-12 h-5 shrink-0"

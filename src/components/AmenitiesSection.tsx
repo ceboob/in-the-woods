@@ -72,7 +72,7 @@ const AmenitiesSection = () => {
   const { ref, isVisible } = useScrollReveal();
 
   return (
-    <section id="dom" className="section-padding bg-secondary" aria-labelledby="dom-wyposazenie">
+    <section id="dom" className="section-padding forest-section" aria-labelledby="dom-wyposazenie">
       <div
         ref={ref}
         className={`max-w-7xl mx-auto reveal-section ${isVisible ? 'is-revealed' : ''}`}

@@ -153,7 +153,7 @@ const TestimonialsSection = () => {
   const { ref, isVisible } = useScrollReveal();
 
   return (
-    <section className="section-padding bg-secondary">
+    <section className="section-padding forest-section">
       <div
         ref={ref}
         className={`max-w-7xl mx-auto reveal-section ${isVisible ? 'is-revealed' : ''}`}

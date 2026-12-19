@@ -293,7 +293,7 @@ const Dom = () => (
       </section>
 
       {/* CTA */}
-      <div className="bg-secondary p-8 text-center space-y-4 rounded-xl">
+      <div className="forest-section p-8 text-center space-y-4 rounded-xl">
         <h3 className="font-heading text-2xl font-light">
           Chcesz zobaczyć więcej? Zapytaj o&nbsp;pobyt
         </h3>

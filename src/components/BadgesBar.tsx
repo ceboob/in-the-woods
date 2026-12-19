@@ -13,7 +13,7 @@ const badges = [
 ];
 
 const BadgesBar = () => (
-  <div className="px-6 md:px-12 py-8 bg-secondary border-y border-border overflow-x-auto">
+  <div className="px-6 md:px-12 py-8 forest-section border-y border-border overflow-x-auto">
     <div className="flex items-center justify-center gap-4 md:gap-6 min-w-max mx-auto">
       {badges.map((b, i) =>
         b.href.startsWith('#') ? (

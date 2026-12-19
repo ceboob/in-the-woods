@@ -205,8 +205,8 @@ const DomekSuprasl = () => (
         </div>
       </section>
 
-      <section className="bg-secondary p-8 text-center space-y-4 mt-12">
-        <h2 className="font-heading text-2xl font-light">Sprawdźcie, czy domek jest wolny</h2>
+      <section className="forest-section p-8 text-center space-y-4 mt-12">
+        <h2 className="font-heading text-2xl font-light text-foreground">Sprawdźcie, czy domek jest wolny</h2>
         <p className="text-muted-foreground">
           Napiszcie, kiedy chcecie przyjechać i&nbsp;w&nbsp;ile osób. Maciej odpisze zwykle
           w&nbsp;kilka godzin.

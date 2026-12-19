@@ -7,17 +7,12 @@ import { TooltipProvider } from '@/components/ui/tooltip';
 import CookieConsent from './components/CookieConsent';
 import GTMTracker from './components/GTMTracker';
 import ClientRoutes from './routes/ClientRoutes';
+import PageLoader from './components/PageLoader';
 
 const Sonner = lazy(() => import('@/components/ui/sonner').then((m) => ({ default: m.Toaster })));
 const Toaster = lazy(() => import('@/components/ui/toaster').then((m) => ({ default: m.Toaster })));
 
 const queryClient = new QueryClient();
-
-const PageLoader = () => (
-  <div className="min-h-screen flex items-center justify-center bg-background">
-    <div className="w-8 h-8 border-2 border-forest border-t-transparent rounded-full animate-spin" />
-  </div>
-);
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
