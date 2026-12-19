@@ -5,7 +5,7 @@ const SEOTextSection = () => {
   const { ref, isVisible } = useScrollReveal();
 
   return (
-    <section className="section-padding bg-secondary">
+    <section className="section-padding forest-section">
       <div
         ref={ref}
         className={`max-w-4xl mx-auto reveal-section ${isVisible ? 'is-revealed' : ''}`}

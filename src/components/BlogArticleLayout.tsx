@@ -4,6 +4,7 @@ import { Phone, Mail, ArrowLeft, Calendar, Clock, ChevronRight } from 'lucide-re
 import { Helmet } from 'react-helmet-async';
 import SEOHead from '@/components/SEOHead';
 import GuideLinks from '@/components/GuideLinks';
+import BrandLogo from '@/components/BrandLogo';
 import { buildBlogPostingSchema } from '@/lib/structuredData';
 
 interface FAQ {
@@ -120,8 +121,8 @@ const BlogArticleLayout = ({
       {/* Navbar */}
       <nav className="bg-background border-b border-border sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-16">
-          <Link to="/" className="font-display text-xl tracking-wide text-foreground logo-glow">
-            In The Woods
+          <Link to="/">
+            <BrandLogo onSurface className="w-40 lg:w-44" />
           </Link>
           <div className="hidden md:flex items-center gap-6">
             <Link to="/blog" className="nav-link text-foreground/70 hover:text-foreground">
@@ -256,7 +257,7 @@ const BlogArticleLayout = ({
       )}
 
       {/* Booking CTA */}
-      <section className="px-6 md:px-12 py-16 bg-secondary">
+      <section className="px-6 md:px-12 py-16 forest-section">
         <div className="max-w-3xl mx-auto text-center space-y-6">
           <h2 className="font-heading text-3xl font-light text-foreground">
             Gdzie nocować w&nbsp;Supraślu?
@@ -294,7 +295,7 @@ const BlogArticleLayout = ({
       {/* Footer */}
       <footer className="bg-foreground text-white/70 px-6 md:px-12 py-8">
         <div className="max-w-7xl mx-auto text-center space-y-4">
-          <p className="font-display text-lg text-white logo-glow">In The Woods</p>
+          <BrandLogo className="mx-auto w-40" />
           <div className="flex flex-wrap justify-center gap-4 text-sm">
             <Link to="/" className="hover:text-primary transition-colors">
               Strona główna

@@ -107,8 +107,8 @@ const DomWLesieSuprasl = () => (
         .
       </p>
 
-      <div className="bg-secondary p-8 text-center space-y-4 mt-12">
-        <h3 className="font-heading text-2xl font-light">Sprawdźcie wolne terminy</h3>
+      <div className="forest-section p-8 text-center space-y-4 mt-12">
+        <h3 className="font-heading text-2xl font-light text-foreground">Sprawdźcie wolne terminy</h3>
         <p className="text-muted-foreground">
           Maciej odpisuje zwykle w&nbsp;kilka godzin. Pytanie nic nie kosztuje.
         </p>

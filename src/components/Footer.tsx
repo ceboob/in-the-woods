@@ -1,6 +1,7 @@
 import { Instagram, Facebook, Phone, Mail } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import GuideLinks from '@/components/GuideLinks';
+import BrandLogo from '@/components/BrandLogo';
 
 const socialLinkClass =
   'group inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/5 text-white/75 shadow-sm backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/50 hover:bg-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60 focus-visible:ring-offset-2 focus-visible:ring-offset-foreground';
@@ -13,7 +14,7 @@ const Footer = () => (
     <div className="mx-auto max-w-7xl">
       <div className="flex flex-col items-center justify-between gap-8 md:flex-row md:items-start">
         <div className="text-center md:text-left">
-          <p className="logo-glow mb-2 font-display text-2xl text-white">In The Woods</p>
+          <BrandLogo className="mx-auto mb-2 w-44 md:mx-0" />
           <p className="mb-3 text-sm text-white/70">Dom w&nbsp;Puszczy · Supraśl · Podlasie</p>
           <p className="text-xs text-white/70">Konne 109/1, 16-030 Supraśl</p>
           <p className="text-xs text-white/70">Gospodarz: Maciej</p>

@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import SEOHead from '@/components/SEOHead';
+import BrandLogo from '@/components/BrandLogo';
 import { Phone, ArrowRight, Calendar, Clock } from 'lucide-react';
 import blogKanal from '@/assets/blog-kanal-kopanica-optimized.webp';
 import blogMeadow from '@/assets/Fot.-Andrzej-Stachurski-1-optimized.webp';
@@ -357,8 +358,8 @@ const Blog = () => {
       {/* Navbar */}
       <nav className="bg-background border-b border-border sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-16">
-          <Link to="/" className="font-display text-xl tracking-wide text-foreground logo-glow">
-            In The Woods
+          <Link to="/">
+            <BrandLogo onSurface className="w-40 lg:w-44" />
           </Link>
           <div className="hidden md:flex items-center gap-6">
             <Link to="/blog" className="nav-link text-foreground font-medium">
@@ -390,7 +391,7 @@ const Blog = () => {
       </nav>
 
       {/* Hero */}
-      <header className="relative py-20 md:py-28 px-6 md:px-12 bg-secondary">
+      <header className="relative py-20 md:py-28 px-6 md:px-12 forest-section">
         <div className="max-w-4xl mx-auto text-center space-y-4">
           <h1 className="font-heading text-4xl md:text-5xl font-light text-foreground">
             Blog — Supraśl i&nbsp;okolice
@@ -489,7 +490,7 @@ const Blog = () => {
       </section>
 
       {/* CTA */}
-      <section className="px-6 md:px-12 py-16 bg-secondary">
+      <section className="px-6 md:px-12 py-16 forest-section">
         <div className="max-w-3xl mx-auto text-center space-y-6">
           <h2 className="font-heading text-3xl font-light text-foreground">
             Planujecie wizytę w&nbsp;Supraślu?
@@ -507,7 +508,7 @@ const Blog = () => {
       {/* Footer */}
       <footer className="bg-foreground text-white/70 px-6 md:px-12 py-8">
         <div className="max-w-7xl mx-auto text-center space-y-4">
-          <p className="font-display text-lg text-white logo-glow">In The Woods</p>
+          <BrandLogo className="mx-auto w-40" />
           <div className="flex flex-wrap justify-center gap-4 text-sm">
             <Link to="/" className="hover:text-white transition-colors">
               Strona główna

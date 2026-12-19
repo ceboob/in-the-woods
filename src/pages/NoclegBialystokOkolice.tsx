@@ -150,7 +150,7 @@ const NoclegBialystokOkolice = () => (
         </div>
       </section>
 
-      <section className="not-prose bg-secondary p-8 text-center">
+      <section className="not-prose forest-section p-8 text-center">
         <h2 className="font-heading text-2xl font-light">Sprawdźcie wolne terminy</h2>
         <p className="mx-auto mt-3 max-w-2xl text-muted-foreground">
           Napiszcie, kiedy chcecie przyjechać i&nbsp;ile Was będzie. Maciej odpisze zwykle

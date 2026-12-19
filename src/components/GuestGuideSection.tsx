@@ -13,7 +13,7 @@ const GuestGuideSection = () => {
   const { ref, isVisible } = useScrollReveal();
 
   return (
-    <section className="section-padding bg-secondary">
+    <section className="section-padding forest-section">
       <div
         ref={ref}
         className={`max-w-4xl mx-auto text-center reveal-section ${isVisible ? 'is-revealed' : ''}`}
@@ -50,7 +50,7 @@ const GuestGuideSection = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Pobierz informator w&nbsp;PDF (otworzy się w&nbsp;nowej karcie)"
-            className="inline-flex items-center gap-2 border border-primary text-primary hover:bg-primary hover:text-white px-6 py-3 rounded-lg text-sm font-medium transition-colors"
+            className="inline-flex items-center gap-2 border border-primary text-primary hover:bg-primary hover:text-primary-foreground px-6 py-3 rounded-lg text-sm font-medium transition-colors"
           >
             <BookOpen className="w-4 h-4" /> Pobierz PDF
           </a>

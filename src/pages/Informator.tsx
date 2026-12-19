@@ -28,6 +28,7 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion';
 import SEOHead from '@/components/SEOHead';
+import BrandLogo from '@/components/BrandLogo';
 import { property } from '@/data/property';
 
 const Informator = () => {
@@ -47,8 +48,8 @@ const Informator = () => {
       {/* Navbar */}
       <nav className="bg-background border-b border-border sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-16">
-          <Link to="/" className="font-display text-xl tracking-wide text-foreground">
-            In The Woods
+          <Link to="/">
+            <BrandLogo onSurface className="w-40 lg:w-44" />
           </Link>
           <div className="hidden md:flex items-center gap-6">
             <Link to="/" className="nav-link text-foreground/70 hover:text-foreground">
@@ -520,7 +521,7 @@ const Informator = () => {
       {/* Footer */}
       <footer className="bg-foreground text-white/70 px-6 md:px-12 py-8">
         <div className="max-w-7xl mx-auto text-center space-y-4">
-          <p className="font-display text-lg text-white">In The Woods</p>
+          <BrandLogo className="mx-auto w-40" />
           <div className="flex flex-wrap justify-center gap-4 text-sm">
             <Link to="/" className="hover:text-white transition-colors">
               Strona główna
